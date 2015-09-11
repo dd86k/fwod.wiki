@@ -1,2 +1,3 @@
-> 1. 1. * _**### ## # How does THAT even work?**_
-***
+# fwod Wiki
+
+Coming at some point!
