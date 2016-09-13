@@ -1,0 +1,34 @@
+- [x] Multi-layer buffers
+- [x] Collision system
+- [x] Menu
+- [x] Hit system
+- [x] Statistics
+- [ ] Person.cs
+  - [ ] Inventory system
+  - [ ] Leveling system
+  - [x] Attack system
+- [ ] Item.cs
+  - [ ] Weapons *
+    - [ ] Sword
+	- [ ] Gun
+  - [ ] Food and Drinks *
+  - [ ] Armors *
+- [ ] Game.cs
+  - [ ] Turns
+  - [ ] Enemy AI
+- [ ] Floor.cs
+  - [ ] Multi-Floor system
+  - [ ] Puzzles
+    - [ ] Sokoban
+    - [ ] Terminal
+  - [ ] Random chamber generator
+  - [ ] Bosses (Optional)
+- [ ] One final round
+  - [ ] Fixes
+    - [ ] Mono
+  - [ ] Optimization
+    - [ ] Change types (e.g. int to byte for Damage)
+	- [ ] Less calls
+- [ ] Wiki (Optional)
+- [ ] Official Release (1.0.0.0)
+  - [ ] Celebrate! (PARTY HARD)
