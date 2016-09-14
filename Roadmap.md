@@ -16,13 +16,13 @@
 - [ ] Game.cs
   - [ ] Turns
   - [ ] Enemy AI
-- [ ] Floor.cs
+- [ ] `MapMananger.cs`
   - [ ] Multi-Floor system
   - [ ] Puzzles
-    - [ ] Sokoban
     - [ ] Terminal
   - [ ] Random chamber generator
   - [ ] Bosses (Optional)
+- [ ] Add controller support (XInput)
 - [ ] One final round
   - [ ] Fixes
     - [ ] Mono
