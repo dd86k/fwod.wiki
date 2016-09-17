@@ -5,24 +5,24 @@
 - [x] Statistics
 - [ ] Person.cs
   - [ ] Inventory system
-  - [ ] Leveling system
+  - [ ] Levelling system
   - [x] Attack system
 - [ ] Item.cs
   - [ ] Weapons *
     - [ ] Sword
 	- [ ] Gun
   - [ ] Food and Drinks *
-  - [ ] Armors *
+  - [ ] Armours *
 - [ ] Game.cs
   - [ ] Turns
   - [ ] Enemy AI
-- [ ] `MapMananger.cs`
+- [ ] `MapManager.cs`
   - [ ] Multi-Floor system
   - [ ] Puzzles
     - [ ] Terminal
   - [ ] Random chamber generator
   - [ ] Bosses (Optional)
-- [ ] Add controller support (XInput)
+- [ ] Add controller support maybe (XInput)
 - [ ] One final round
   - [ ] Fixes
     - [ ] Mono
