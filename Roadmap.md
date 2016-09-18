@@ -14,10 +14,7 @@ Questions marks after the label indicates that a feature might be implemented.
     - [ ] Mini-map?
   - [ ] Levelling system
   - [x] Attack system
-- [ ] Item.cs
-  - [x] Weapon
-  - [ ] Food and Drinks
-  - [x] Armor
+- [x] Item.cs
 - [ ] Game.cs
   - [ ] Turns
   - [ ] AI
