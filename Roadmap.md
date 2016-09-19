@@ -28,12 +28,11 @@ Questions marks after the label indicates that a feature might be implemented.
 - [ ] Save/Load
   - [ ] Binary encoding
   - [ ] Encryption
+- [ ] Alpha phase reached
 - [ ] Add controller support? (XInput)
-- [ ] One final check-up
-  - [ ] Fixes
-  - [ ] Mono sanity check
-  - [ ] Optimizations
-- [ ] Wiki (Optional)
-- [ ] Code documentation
+- [ ] Beta phase reached
+- [ ] Wiki?
+- [ ] Release candidate
+- [ ] Code documentation?
 - [ ] Official Release (1.0.0)
 - [ ] Celebrate! (PARTY HARD)
