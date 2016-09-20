@@ -2,7 +2,7 @@ This is the road-map for fwod.
 
 Ticked boxes indicate that the system is mostly implemented.
 
-Questions marks after the label indicates that a feature might be implemented.
+Questions marks after the label indicates that a feature is being considered.
 
 - [x] Multi-layer buffers
 - [x] Collision system
@@ -11,20 +11,19 @@ Questions marks after the label indicates that a feature might be implemented.
 - [x] Statistics
 - [ ] Person.cs
   - [ ] Inventory system
-    - [ ] Mini-map?
   - [ ] Levelling system
   - [x] Attack system
 - [x] Item.cs
-- [ ] Game.cs
-  - [ ] Turns
-  - [ ] AI
 - [ ] Map manager
   - [ ] Multi-Floor system
   - [ ] Puzzles
     - [ ] Terminal
     - [ ] Riddles
-  - [ ] Random chamber generator
+  - [ ] Random map generator
   - [ ] Bosses?
+- [ ] Game.cs
+  - [ ] Turns
+  - [ ] AI
 - [ ] Save/Load
   - [ ] Binary encoding
   - [ ] Encryption
