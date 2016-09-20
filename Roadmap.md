@@ -1,6 +1,6 @@
 This is the road-map for fwod.
 
-Ticked boxes indicate that the system is implemented, but please note that it may be unchecked if it needs to be adjusted for another feature. Usually features try to be flexible enough to prevent this.
+Ticked boxes indicate that the system is mostly implemented.
 
 Questions marks after the label indicates that a feature might be implemented.
 
