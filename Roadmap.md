@@ -4,6 +4,8 @@ Ticked boxes indicate that the system is mostly implemented.
 
 Questions marks after the label indicates that a feature is being considered.
 
+## Development phase
+
 - [x] Multi-layer buffers
 - [x] Collision system
 - [x] Menu
@@ -24,14 +26,22 @@ Questions marks after the label indicates that a feature is being considered.
 - [ ] Game.cs
   - [ ] Turns
   - [ ] AI
+
+## Alpha phase
+
 - [ ] Save/Load
   - [ ] Binary encoding
   - [ ] Encryption
-- [ ] Alpha phase reached
 - [ ] Add controller support? (XInput)
-- [ ] Beta phase reached
+
+## Beta phase
+
 - [ ] Wiki?
-- [ ] Release candidate
+
+## Release candidate
+
 - [ ] Code documentation?
-- [ ] Official Release (1.0.0)
+
+## Official Release
+
 - [ ] Celebrate! (PARTY HARD)
