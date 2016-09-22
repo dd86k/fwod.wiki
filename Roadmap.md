@@ -16,15 +16,14 @@ Questions marks after the label indicates that a feature is being considered.
   - [ ] Levelling system
   - [x] Attack system
 - [x] Item.cs
+- [ ] Puzzles
+  - [ ] Terminal
+  - [ ] Riddles
 - [ ] Map manager
   - [ ] Multi-Floor system
-  - [ ] Puzzles
-    - [ ] Terminal
-    - [ ] Riddles
   - [ ] Random map generator
-  - [ ] Bosses?
+  - [ ] Bosses? (every 10 level)
 - [ ] Game.cs
-  - [ ] Turns
   - [ ] AI
 
 ## Alpha phase
@@ -36,6 +35,7 @@ Questions marks after the label indicates that a feature is being considered.
 
 ## Beta phase
 
+- [ ] Colors
 - [ ] Wiki?
 
 ## Release candidate
